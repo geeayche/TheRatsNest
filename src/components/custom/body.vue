@@ -174,7 +174,7 @@ function setImage(image) {
           <p
             class="flex mx-auto text-red-500 mt-10 mb-5 text-center text-sm md:text-xl font-semibold"
           >
-            The Rat's Nest 2026
+            The Rat's Nest 2026.
           </p>
         </div>
       </div>
